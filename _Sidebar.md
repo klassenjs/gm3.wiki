@@ -1,2 +1,2 @@
-* [Home](https://github.com/geomoose/geomoose/wiki)
+* [Home](..)
 * [PSC Meetings](PSC-Meeting-Notes)
